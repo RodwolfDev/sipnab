@@ -156,7 +156,7 @@ tokio = { version = "1", features = ["full"], optional = true }
 #
 # Default features kept: the only one is `macros`, which is the whole point --
 # `#[utoipa::path]` and `#[derive(OpenApi)]` live there.
-utoipa = { version = "5", optional = true }
+utoipa = { version = "6", optional = true }
 
 # Phase 8.1: MCP server (Model Context Protocol)
 rmcp = { version = "3", default-features = false, features = ["server", "transport-io", "macros", "schemars"], optional = true }
