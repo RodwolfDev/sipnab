@@ -73,7 +73,7 @@ flate2 = "1"
 # wrong, and walkdir carries the symlink-loop protection a naive recursive
 # read_dir does not.
 glob = "0.3"
-walkdir = "2"
+walkdir = "3"
 tempfile = { version = "3", optional = true }
 etherparse = "0.21"
 clap = { version = "4", features = ["derive", "env", "string"], optional = true }
